@@ -1,6 +1,6 @@
 <div align="center">
 
-# `ymico`
+# `ym1co`
 
 **Systems, Desktop UI & Linux Rice Enthusiast**
 
