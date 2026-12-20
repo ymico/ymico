@@ -1,51 +1,54 @@
 <div align="center">
 
-# `ymico`
+<img src="./banner.svg" alt="ymico — Misty Torii Forest" width="100%" />
 
-**Systems, Desktop UI & Linux Rice Enthusiast**
+<br />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/OS-Fedora%20Linux-51A2DA?style=flat-square&logo=fedora&logoColor=white" alt="Fedora" />
-  <img src="https://img.shields.io/badge/WM-Hyprland-00A598?style=flat-square&logo=wayland&logoColor=white" alt="Hyprland" />
-  <img src="https://img.shields.io/badge/Theme-Amethyst%20Pixel-9d7cd8?style=flat-square" alt="Theme" />
-  <img src="https://img.shields.io/badge/Focus-Rust%20%7C%20TypeScript-DEA584?style=flat-square" alt="Focus" />
+  <img src="https://img.shields.io/badge/OS-Fedora%20Linux-111412?style=flat-square&logo=fedora&logoColor=c8d3cc&labelColor=080a09" alt="Fedora Linux" />
+  <img src="https://img.shields.io/badge/WM-Hyprland-111412?style=flat-square&logo=wayland&logoColor=c8d3cc&labelColor=080a09" alt="Hyprland" />
+  <img src="https://img.shields.io/badge/Theme-Misty%20Torii%20Forest-111412?style=flat-square&color=232925&labelColor=080a09" alt="Misty Torii Forest" />
+  <img src="https://img.shields.io/badge/Focus-Rust%20%7C%20TypeScript-111412?style=flat-square&logo=rust&logoColor=c8d3cc&labelColor=080a09" alt="Rust & TypeScript" />
 </p>
-
----
 
 </div>
 
-### 🔮 Featured Projects
+---
+
+### Projects
 
 | Project | Description | Stack |
-|---|---|---|
-| [**rustcord**](https://github.com/ymico/rustcord) | Ultra-lightweight native Discord client with egui & wgpu | `Rust` `wgpu` `egui` |
-| [**dotfiles**](https://github.com/ymico/dotfiles) | Amethyst pixel rice for Hyprland, Waybar, Ghostty & SwayNC | `Hyprland` `Waybar` `CSS` |
-| [**aurum-planner**](https://github.com/ymico/aurum-planner) | Modern productivity & financial planning dashboard | `Next.js` `TypeScript` `Drizzle` |
-| [**zen-stylite**](https://github.com/ymico/zen-stylite) | User style manager & custom theme injector for Zen Browser | `JavaScript` `WebExtension` `CSS` |
-| [**deepseek-cli**](https://github.com/ymico/deepseek-cli) | Fast, native CLI client for DeepSeek LLM reasoning APIs | `Rust` `Tokio` `Reqwest` |
+| :--- | :--- | :--- |
+| [**rustcord**](https://github.com/ymico/rustcord) | Ultra-lightweight native Discord client built with egui & wgpu | `Rust` `wgpu` `egui` |
+| [**dotfiles**](https://github.com/ymico/dotfiles) | Misty Torii Forest — minimal Hyprland rice tuned for 6h+ laptop battery | `Hyprland` `Waybar` `CSS` |
+| [**aurum-planner**](https://github.com/ymico/aurum-planner) | Productivity & financial planning dashboard | `Next.js` `TypeScript` `Drizzle` |
+| [**zen-stylite**](https://github.com/ymico/zen-stylite) | Custom theme injector & user style manager for Zen Browser | `JavaScript` `WebExtension` |
+| [**deepseek-cli**](https://github.com/ymico/deepseek-cli) | Fast native CLI client for DeepSeek reasoning APIs | `Rust` `Tokio` `Reqwest` |
 
 ---
 
-### 🛠️ Tech Stack & Tooling
+### Stack
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Ghostty-000000?style=for-the-badge&logo=ghostty&logoColor=white" alt="Ghostty" />
+  <img src="https://img.shields.io/badge/Rust-080a09?style=for-the-badge&logo=rust&logoColor=c8d3cc" alt="Rust" />
+  <img src="https://img.shields.io/badge/TypeScript-080a09?style=for-the-badge&logo=typescript&logoColor=c8d3cc" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-080a09?style=for-the-badge&logo=python&logoColor=c8d3cc" alt="Python" />
+  <img src="https://img.shields.io/badge/React-080a09?style=for-the-badge&logo=react&logoColor=c8d3cc" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-080a09?style=for-the-badge&logo=nextdotjs&logoColor=c8d3cc" alt="Next.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-080a09?style=for-the-badge&logo=postgresql&logoColor=c8d3cc" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Linux-080a09?style=for-the-badge&logo=linux&logoColor=c8d3cc" alt="Linux" />
+  <img src="https://img.shields.io/badge/Ghostty-080a09?style=for-the-badge&logo=ghostty&logoColor=c8d3cc" alt="Ghostty" />
 </p>
 
 ---
 
 <div align="center">
 
-[![ymico's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ymico&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0d1a&title_color=bb9af7&icon_color=7aa2f7&text_color=c0caf5)](https://github.com/ymico)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ymico&show_icons=true&hide_border=true&bg_color=080a09&title_color=c8d3cc&icon_color=7d8781&text_color=e8ede9&ring_color=c8d3cc" alt="ymico GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ymico&layout=compact&hide_border=true&bg_color=080a09&title_color=c8d3cc&text_color=e8ede9" alt="Top Languages" />
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ymico&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0d1a&title_color=bb9af7&text_color=c0caf5)](https://github.com/ymico)
+<br />
+
+<img src="https://streak-stats.demolab.com/?user=ymico&hide_border=true&background=080a09&ring=c8d3cc&fire=c8d3cc&currStreakLabel=c8d3cc&sideLabels=9aa89e&currStreakNum=e8ede9&sideNums=e8ede9&dates=6b776f" alt="GitHub Streak" />
 
 </div>
